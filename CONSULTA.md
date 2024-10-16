@@ -26,6 +26,8 @@ Cuando el cliente docker ejecuta comandos como `run`, `stop` o `deployment`, est
 
 En otras palabras docker es un herramienta muy interesante y demasiado efectiva para nosotros poder administrar de mejor manera nuestras aplicaciones aprovechando todos los recursos y ayudas que nos brinda esta herramienta 
 
-https://dzone.com/articles/how-do-the-docker-client-and-docker-serves-work
-https://www.ionos.mx/digitalguide/servidores/know-how/docker-tools-el-ecosistema-docker-de-cerca/
-https://www.ionos.com/es-us/digitalguide/servidores/know-how/que-es-docker/
+DZone. (n.d.). How do the Docker client and Docker servers work? Recuperado de https://dzone.com/articles/how-do-the-docker-client-and-docker-serves-work
+
+IONOS. (n.d.). Docker tools: el ecosistema Docker de cerca. Recuperado de https://www.ionos.mx/digitalguide/servidores/know-how/docker-tools-el-ecosistema-docker-de-cerca/
+
+IONOS. (n.d.). ¿Qué es Docker? Recuperado de https://www.ionos.com/es-us/digitalguide/servidores/know-how/que-es-docker/
